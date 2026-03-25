@@ -1,0 +1,55 @@
+/** src/index.css*/
+
+/** Fuentes */
+@font-face {
+  font-family: 'Habraham';
+  src: url('./assets/fonts/jetBrainsMono/JetBrainsMono-MediumItalic.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Moises';
+  src: url('./assets/fonts/dancingScript/DancingScript-VariableFont_wght.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Mesias';
+  src: url('./assets/fonts/raleway/Raleway-ExtraLightItalic.ttf') format('truetype');
+  font-weight: 600;
+  font-style: italic;
+}
+/** ====  Variables Marítima ==== */
+/* --- VARIABLES DE COLORES Y ESTILOS --- */
+:root {
+  /* Paleta Marítima */
+  --primary-navy: #003366;
+  --secondary-blue: #0077be;
+  --accent-gold: #c5a059;
+  --bg-light: rgb(81, 126, 107);
+  --text-dark: #333333;
+  --white: #ffffff;
+
+  /* Asignación de Fuentes */
+  --font-main: 'Mesias', sans-serif;
+  --font-code: 'Habraham', monospace;
+  --font-fancy: 'Moises', cursive;
+  
+  /* Espaciados y Bordes */
+  --radius-md: 8px;
+  --shadow-sm: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* RESET GLOBAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+}
+

@@ -1,0 +1,44 @@
+/** Aside.module.css */
+
+.sidebar {
+    width: 240px; /** UN poco más ancho para las fuentes cursive */
+    min-height: calc(100vh - 70px);
+    background-color: var(--bg-light);
+    padding: 1.5rem;
+    border-right: 1.2px solid rgba(67, 95, 19, 0.4);
+}
+.title {
+    color: var(--primary-navy);
+    font-family: var(--font-main);
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+}
+.list {
+    list-style: none;
+    padding: 0;
+}
+.item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    color: var(--text-dark);
+    font-family: var(--font-main);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 8px;
+}
+.item:hover {
+    background-color: rgba(0, 119, 190, 0.1); /** Usamos Secondary Blue con opacidad */
+    color: var(--white);
+    transform: translateX(5px);
+}
+.icon {
+    color: var(--white);
+    display: flex;
+    align-items: center;
+}
